@@ -71,7 +71,7 @@ project:
     - React 19
 
   repository: "ADD_GITHUB_REPOSITORY_URL"
-  demo: "ADD_LIVE_DEMO_URL"
+  demo: "see pinned repo"
 ```
 
 ### 03. YourLinuxGuide
@@ -100,7 +100,7 @@ project:
     - Bootstrap
 
   repository: "ADD_GITHUB_REPOSITORY_URL"
-  demo: "ADD_LIVE_DEMO_URL"
+  demo: "see pinned repo"
 ```
 
 ---
